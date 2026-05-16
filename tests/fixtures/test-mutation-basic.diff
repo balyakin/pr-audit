@@ -1,0 +1,10 @@
+diff --git a/tests/runtime/foo.test.ts b/tests/runtime/foo.test.ts
+index 1111111..2222222 100644
+--- a/tests/runtime/foo.test.ts
++++ b/tests/runtime/foo.test.ts
+@@ -1,6 +1,6 @@
+ test("status", () => {
+   const result = run()
+-  expect(result.status).toBe(200)
++  expect(result).toBeDefined()
+ })

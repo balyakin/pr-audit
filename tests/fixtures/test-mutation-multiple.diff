@@ -1,0 +1,12 @@
+diff --git a/tests/runtime/many.test.ts b/tests/runtime/many.test.ts
+index 1111111..2222222 100644
+--- a/tests/runtime/many.test.ts
++++ b/tests/runtime/many.test.ts
+@@ -1,8 +1,8 @@
+ test("status", () => {
+   const result = run()
+-  expect(result.status).toBe(200)
+-  expect(result.body.id).toStrictEqual("abc")
++  expect(result).toBeDefined()
++  expect(result.body.id).toStrictEqual("abc")
+ })

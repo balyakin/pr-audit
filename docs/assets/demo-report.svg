@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="620" viewBox="0 0 1160 620" role="img" aria-labelledby="title desc">
+  <title id="title">pr-audit terminal report screenshot</title>
+  <desc id="desc">A terminal-style screenshot showing a pr-audit risk summary and suggested review order.</desc>
+  <rect width="1160" height="620" fill="#111827"/>
+  <rect x="32" y="32" width="1096" height="556" rx="8" fill="#0b1020" stroke="#334155"/>
+  <circle cx="64" cy="62" r="7" fill="#ef4444"/>
+  <circle cx="88" cy="62" r="7" fill="#f59e0b"/>
+  <circle cx="112" cy="62" r="7" fill="#22c55e"/>
+  <text x="144" y="68" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">pr-audit demo</text>
+  <text x="64" y="122" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="700">Risk score: 100/100</text>
+  <text x="64" y="166" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">Files: 5 | +16 -3 | Findings: 10</text>
+  <text x="64" y="208" fill="#fca5a5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">high 6</text>
+  <text x="150" y="208" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">medium 4</text>
+  <text x="270" y="208" fill="#93c5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">low 0</text>
+  <text x="64" y="268" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700">Top risks</text>
+  <text x="88" y="310" fill="#e5e7eb" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">1. Removed assertion in test file in 2 places</text>
+  <text x="88" y="344" fill="#e5e7eb" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">2. Assertion appears weakened in 1 place</text>
+  <text x="88" y="378" fill="#e5e7eb" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">3. Rust unsafe added in 1 place</text>
+  <text x="88" y="412" fill="#e5e7eb" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">4. TypeScript check suppression added in 1 place</text>
+  <text x="64" y="478" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700">Suggested review order</text>
+  <text x="88" y="520" fill="#e5e7eb" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">tests/runtime/session.test.ts  risk 92   findings 6</text>
+  <text x="88" y="552" fill="#e5e7eb" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">src/public-api.ts             risk 26   findings 2</text>
+</svg>

@@ -1,0 +1,6 @@
+src/
+tests/
+coverage/
+*.tsbuildinfo
+pipeline.sh
+SPEC.md

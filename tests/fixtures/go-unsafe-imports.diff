@@ -1,0 +1,14 @@
+diff --git a/src/main.go b/src/main.go
+index 1111111..2222222 100644
+--- a/src/main.go
++++ b/src/main.go
+@@ -1,6 +1,8 @@
+ package main
+ 
+ import (
+     "fmt"
++    _ "unsafe"
+ )
+ 
++import us "unsafe"
+ func main() {}
